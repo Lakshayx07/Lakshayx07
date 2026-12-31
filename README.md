@@ -28,9 +28,16 @@ I enjoy building practical applications, solving problems and exploring new tech
   
 ### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Lakshayx07&show_icons=true&theme=tokyonight&hide_border=true)
+## 📊 GitHub Analytics
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Lakshayx07&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Lakshayx07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img width="49%" src="https://github-readme-streak-stats.demolab.com?user=Lakshayx07&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lakshayx07&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 ### 🤝 Connect With Me
 
