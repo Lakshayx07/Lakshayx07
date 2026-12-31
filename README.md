@@ -26,18 +26,20 @@ I enjoy building practical applications, solving problems and exploring new tech
 - **[Karyaply](https://github.com/Lakshayx07/karyaply)** – A featured development project.
 - **[CollageAdda](https://github.com/Lakshayx07/CollageAdda)** – A student-focused community platform.
   
-### 📊 GitHub Statistics
 
 ## 📊 GitHub Analytics
 
+<h2 align="center">📊 GitHub Analytics</h2>
+
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Lakshayx07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img width="49%" src="https://github-readme-streak-stats.demolab.com?user=Lakshayx07&theme=tokyonight&hide_border=true" />
+  <img width="85%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Lakshayx07&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lakshayx07&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Lakshayx07&theme=tokyonight" />
+  <img width="40%" src="https://streak-stats.demolab.com?user=Lakshayx07&theme=tokyonight&hide_border=true" />
 </p>
+
 
 ### 🤝 Connect With Me
 
